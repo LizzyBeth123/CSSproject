@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.work .container {
+  display: flex;
+  margin: 0 auto;
+  width: 80%;
+  max-width: 1200px;
+  margin-top: 70px;
+  gap: 20px;
+  background-color: rgba(240, 238, 238, 0.958);
+}
+.image {
+  background-image: url(https://images.unsplash.com/photo-1762912302731-508b4580735f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8);
+  height: 350px;
+  width: 550px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.second {
+  padding-top: 50px;
+}
+h4 {
+  font-size: 25px;
+  padding-bottom: 10px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+p {
+  padding-bottom: 20px;
+  font-family: "Times New Roman", Times, serif;
+  color: grey;
+}
+.title {
+  color: grey;
+  padding-bottom: 5px;
+}
+h5 {
+  padding-bottom: 5px;
+}
